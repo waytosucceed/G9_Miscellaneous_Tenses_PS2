@@ -1,0 +1,39 @@
+{
+  "heading": "G9NL_Miscellaneous Tenses(Writing)",
+  "topics": [
+    {
+      "heading": "Miscellaneous Tenses",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Pullulate”, which means - To teem, swarm, or multiply rapidly; to sprout or grow abundantly.",
+          "text_area": "",
+          "answer": ["After the heavy rains, the forest floor began to pullulate with mushrooms sprouting everywhere."]
+        },
+        
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Ensconced”, which means - Settled comfortably or securely; hidden or sheltered.",
+          "text_area": "",
+          "answer": ["She was comfortably ensconced in a warm blanket, reading her favourite novel by the fire."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Forsaken”, which means - Abandoned or deserted; left behind without care.",
+          "text_area": "",
+          "answer": ["The old railway station stood forsaken, its platforms empty and covered in weeds."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Read the following passages.</b><br><b>Passage 1</b> is written using the Future Perfect and Future Perfect Continuous tense.<br><b>While passage 2</b> uses the Simple Past and Past Continuous tenses.<br>Read them carefully and rewrite them using: <br><b>FOR PASSAGE 1</b>: The Simple Future and Future Continuous tenses.<br><b>FOR PASSAGE 2</b>: The Simple Present and Present Continuous tenses.<br><br><b>Passage 1 — The Science Fair</b><br>By the time the judges arrive, the students will have set up their displays along both sides of the hall. Each team will have been working on their project for over a month. The science teacher will have reviewed every entry and will have given feedback to each group. The younger students will have been decorating the entrance since the morning. By the time the doors open to parents, the hall will have been transformed completely. Every participant will have prepared a short speech, and the winning team will have been practising their presentation for days.<br><br><b>Passage 2 — The Camping Trip</b><br>The group arrived at the campsite just before sunset and began setting up their tents immediately. Some students were gathering firewood while others were unpacking the food supplies. The teacher walked around the campsite and checked that everyone was settled safely. The fire was burning steadily by the time darkness fell. Two students were still struggling with their tent poles when the others started cooking dinner. The stars appeared one by one above the treeline. Everyone sat together around the fire, talking quietly, while the wind was moving softly through the tall gum trees.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
